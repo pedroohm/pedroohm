@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,fastify,python,java,spring,postgres,git,react,docker,githubactions" />
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,python,java,spring,postgres,git,react,docker,githubactions" />
 
 </div>
 
